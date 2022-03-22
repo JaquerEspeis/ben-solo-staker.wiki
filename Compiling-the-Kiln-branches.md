@@ -34,6 +34,10 @@ sudo cp ./build/bin/geth /usr/local/bin
 
 ```
 cd ~
+sudo apt install cmake
+```
+
+```
 curl https://sh.rustup.rs -sSf | sh
 ```
 
