@@ -23,3 +23,7 @@ git clone -b merge-kiln-v2 https://github.com/MariusVanDerWijden/go-ethereum.git
 cd go-ethereum 
 make geth
 ```
+
+```
+sudo cp ./build/bin/geth /usr/local/bin
+```
