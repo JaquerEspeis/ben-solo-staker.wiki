@@ -34,7 +34,7 @@ sudo cp ./build/bin/geth /usr/local/bin
 
 ```
 cd ~
-sudo apt install cmake
+sudo apt install cmake clang
 ```
 
 ```
