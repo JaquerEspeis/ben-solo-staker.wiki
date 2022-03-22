@@ -7,7 +7,7 @@ Following https://notes.ethereum.org/@launchpad/kiln
 ## geth
 
 ```
-sudo apt install make
+sudo apt install build-essential
 ```
 
 ```
